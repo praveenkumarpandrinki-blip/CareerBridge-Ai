@@ -72,39 +72,25 @@ JWT| Authentication
 bcryptjs| Password hashing
 Multer| Resume file uploads
 
-📁 Project Structure
+## 📁 Project Structure
 
+```text
 CareerBridge-Ai/
 │
 ├── backend/
 │   ├── config/
 │   │   └── db.js
-│   ├── middleware/
-│   │   ├── authMiddleware.js
-│   │   └── uploadMiddleware.js
-│   ├── routes/
-│   │   └── authRoutes.js
-│   ├── server.js
-│   ├── package.json
-│   └── package-lock.json
+│   └── server.js
 │
 ├── public/
-│   ├── favicon.svg
-│   └── icons.svg
 │
 ├── src/
 │   ├── assets/
-│   ├── pages/
-│   ├── App.jsx
-│   ├── App.css
-│   ├── index.css
-│   └── main.jsx
+│   └── pages/
 │
-├── index.html
-├── package.json
-├── vite.config.js
-└── README.md
-
+├── README.md
+└── package.json
+```
 ⚙️ Installation and Setup
 
 Follow these steps to run CareerBridge AI locally.
